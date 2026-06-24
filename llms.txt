@@ -1,0 +1,44 @@
+# Maria Ursu — Web Developer
+
+Maria Ursu is a full-stack web developer based in Preston, UK, with over 10 years of professional development experience.
+
+## Contact
+- Email: ursu.mariavictoria@yahoo.com
+- LinkedIn: https://www.linkedin.com/in/mariaursu
+- GitHub: https://github.com/umvy
+- Location: Preston, Lancashire, UK
+
+## Professional Summary
+Full-stack web developer specialising in PHP/Laravel and Vue.js. Currently working remotely at Blue Bay Travel Ltd. Holds a Bachelor's degree in Informatics and multiple FreeCodeCamp certifications. Open to freelance projects.
+
+## Skills
+PHP, Laravel, JavaScript, Vue.js, HTML5, CSS3, Bootstrap, Java, Moodle, Git
+
+## Work Experience
+
+### Blue Bay Travel Ltd — Remote Web Developer
+May 2021 – Present
+Remote full-stack web development role.
+
+### Colonel Duck — Web Developer
+March 2020 – May 2021
+
+### Diamond Consulting 2000 — Developer
+August 2015 – March 2016
+
+### Vortex Info — Developer
+December 2012 – August 2015
+
+## Education
+- Bachelor's Degree in Informatics
+- FreeCodeCamp: Responsive Web Design Certification (completed)
+- FreeCodeCamp: JavaScript Algorithms & Data Structures Certification (completed)
+- FreeCodeCamp: Full Stack Web Development (completed)
+- Google: Using Python to Interact with the Operating System (completed)
+- Google: Crash Course on Python (completed)
+- Google: AI Fundamentals (completed)
+
+## Projects
+- Caketory: Blog and showcase website for a cake designer
+- Tribute Page to Freddie Mercury (CodePen)
+- FreeCodeCamp: Responsive landing page and survey form projects
