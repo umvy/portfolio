@@ -14,4 +14,4 @@ Allow: /
 User-agent: Googlebot
 Allow: /
 
-Sitemap: https://mariaursu.pages.dev/sitemap.xml
+Sitemap: https://portfolio.ursu-mariavictoria.workers.dev/sitemap.xml
